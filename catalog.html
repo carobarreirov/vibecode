@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18372d">
+  <meta name="description" content="Browse festive Christmas recipes for the main event, the sides, and something sweet.">
+  <title>Recipes | Evergreen Table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="catalog.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Evergreen Table home"><span class="mark">e</span> evergreen <i>table</i></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="catalog.html">Recipes</a>
+      <a class="nav-note" href="#sweet">A little something sweet <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="catalog-intro section-wrap">
+      <p class="eyebrow">The recipe collection · Christmas, gathered</p>
+      <div class="catalog-title-row"><h1>A table full<br>of <em>good things.</em></h1><p>For the first cup of cocoa, the long lunch, and the last little slice. Find your place at the table.</p></div>
+    </section>
+
+    <section class="catalog section-wrap" aria-label="Christmas recipe collection">
+      <div class="catalog-tools">
+        <div class="filters" role="group" aria-label="Filter recipes by category">
+          <button class="filter-button selected" type="button" data-filter="all" aria-pressed="true">All recipes <span>06</span></button>
+          <button class="filter-button" type="button" data-filter="mains" aria-pressed="false">Mains <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="sides" aria-pressed="false">Sides <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="sweet" aria-pressed="false">Something sweet <span>02</span></button>
+        </div>
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><span class="visually-hidden">Search recipes</span><input id="recipe-search" type="search" placeholder="Find a recipe" autocomplete="off"></label>
+      </div>
+
+      <div class="recipe-grid" id="recipe-grid">
+        <article class="recipe-card" data-category="mains" data-search="maple glazed roast ham main pork centerpiece">
+          <a class="recipe-image" href="#maple-glazed-ham"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=82" alt="Roasted holiday ham with a glossy glaze" loading="lazy"><span class="recipe-category">THE CENTERPIECE</span></a>
+          <div class="recipe-info"><div class="recipe-topline"><span>MAINS</span><span>2 HRS 20 MIN</span></div><h2 id="maple-glazed-ham">Maple-glazed roast ham</h2><p>Sweet, savory, and worthy of the biggest platter.</p><a class="recipe-link" href="#maple-glazed-ham">View recipe <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="recipe-card" data-category="mains" data-search="mushroom wellington vegetarian pastry main">
+          <a class="recipe-image" href="#mushroom-wellington"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=82" alt="Golden baked pastry for a festive vegetarian main" loading="lazy"><span class="recipe-category">A VEGETARIAN MAIN</span></a>
+          <div class="recipe-info"><div class="recipe-topline"><span>MAINS</span><span>1 HR 35 MIN</span></div><h2 id="mushroom-wellington">Mushroom &amp; chestnut wellington</h2><p>Golden pastry, earthy mushrooms, festive in every slice.</p><a class="recipe-link" href="#mushroom-wellington">View recipe <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="recipe-card" data-category="sides" data-search="rosemary roast potatoes crispy side dish">
+          <a class="recipe-image" href="#rosemary-roast-potatoes"><img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=82" alt="Golden roasted potatoes with rosemary" loading="lazy"><span class="recipe-category">THE CRISPY BIT</span></a>
+          <div class="recipe-info"><div class="recipe-topline"><span>SIDES</span><span>55 MIN</span></div><h2 id="rosemary-roast-potatoes">Rosemary roast potatoes</h2><p>Crunchy corners and fluffy middles. No leftovers expected.</p><a class="recipe-link" href="#rosemary-roast-potatoes">View recipe <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="recipe-card" data-category="sides" data-search="winter citrus salad orange greens pomegranate side">
+          <a class="recipe-image" href="#citrus-salad"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=82" alt="A bright seasonal salad with greens and citrus" loading="lazy"><span class="recipe-category">A BRIGHTER BITE</span></a>
+          <div class="recipe-info"><div class="recipe-topline"><span>SIDES</span><span>20 MIN</span></div><h2 id="citrus-salad">Winter citrus salad</h2><p>Fresh leaves, juicy citrus, and a little crunch.</p><a class="recipe-link" href="#citrus-salad">View recipe <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="recipe-card" data-category="sweet" data-search="sticky gingerbread cake dessert sweet spice">
+          <a class="recipe-image" href="#gingerbread-cake"><img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=1000&q=82" alt="A rich spiced cake for dessert" loading="lazy"><span class="recipe-category">FOR THE SWEET TOOTH</span></a>
+          <div class="recipe-info"><div class="recipe-topline"><span>SOMETHING SWEET</span><span>1 HR 10 MIN</span></div><h2 id="gingerbread-cake">Sticky gingerbread cake</h2><p>Deeply spiced, wonderfully sticky, best with cold cream.</p><a class="recipe-link" href="#gingerbread-cake">View recipe <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="recipe-card" data-category="sweet" data-search="cranberry orange shortbread cookies biscuit sweet">
+          <a class="recipe-image" href="#cranberry-shortbread"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=82" alt="Festive shortbread cookies ready to share" loading="lazy"><span class="recipe-category">ONE FOR THE TIN</span></a>
+          <div class="recipe-info"><div class="recipe-topline"><span>SOMETHING SWEET</span><span>40 MIN</span></div><h2 id="cranberry-shortbread">Cranberry-orange shortbread</h2><p>Buttery little biscuits with a bright, festive finish.</p><a class="recipe-link" href="#cranberry-shortbread">View recipe <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No recipes found. Try another search.</p>
+      <p class="catalog-count" id="catalog-count" aria-live="polite">Showing 6 recipes</p>
+    </section>
+
+    <section class="catalog-note" id="sweet"><div class="catalog-note-inner"><p class="eyebrow light">A good thing to remember</p><p>There’s always room<br>for <em>one more.</em></p><span>Especially dessert.</span></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark footer-mark" href="index.html"><span class="mark">e</span> evergreen <i>table</i></a><span>Made for a very merry table.</span><span>© Evergreen Table</span></footer>
+</body>
+</html>
